@@ -1,0 +1,56 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.thirdpersonnametag",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 1,
+				"visible_bounds_height": 1,
+				"visible_bounds_offset": [0, 0, 0]
+			},
+			"bones": [
+				{
+					"name": "thirdpersonnametag_bone",
+					"pivot": [0, 0, 0],
+					"poly_mesh": {
+						"normalized_uvs": true,
+						"positions": [
+							[-36, -2.4, 0],
+							[-36,  2.4, 0],
+							[ 36, -2.4, 0],
+							[ 36,  2.4, 0]
+						],
+						"normals": [
+							[0, 1, 0]
+						],
+						"uvs": [
+							[1, 0],
+							[1, 1],
+							[0, 1],
+							[0, 0]
+						],
+						"polys": [
+							// Vorderseite (normal)
+							[
+								[0, 0, 0],
+								[1, 0, 1],
+								[3, 0, 2],
+								[2, 0, 3]
+							],
+
+							// Rückseite (UVs gespiegelt!)
+							[
+								[2, 0, 0],
+								[3, 0, 1],
+								[1, 0, 2],
+								[0, 0, 3]
+							]
+						]
+					}
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,51 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.sigmaemote": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "emote_look_down_jump": "query.is_sneaking && query.is_jumping && query.head_x_rotation(0) > 85 && query.head_x_rotation(0) < 95 && !query.is_first_person"
+            },
+            {
+              "emote_look_up_jump": "query.is_sneaking && query.is_jumping && query.head_x_rotation(0) < -85 && query.head_x_rotation(0) > -95 && !query.is_first_person"
+            },
+            {
+              "emote_look_down_click": "query.is_sneaking && v.attack_time > 0 && query.head_x_rotation(0) > 85 && query.head_x_rotation(0) < 95 && !query.is_first_person"
+            },
+            {
+              "emote_look_up_click": "query.is_sneaking && v.attack_time > 0 && query.head_x_rotation(0) < -85 && query.head_x_rotation(0) > -95 && !query.is_first_person"
+            }
+          ]
+        },
+
+        "emote_look_down_jump": {
+          "animations": ["animation.player.floss_dance"],
+          "transitions": [
+            { "default": "query.anim_time > 3" }
+          ]
+        },
+        "emote_look_up_jump": {
+          "animations": ["animation.player.griddy"],
+          "transitions": [
+            { "default": "query.anim_time > 6.5" }
+          ]
+        },
+        "emote_look_down_click": {
+          "animations": ["animation.player.dab"],
+          "transitions": [
+            { "default": "query.anim_time > 3" }
+          ]
+        },
+        "emote_look_up_click": {
+          "animations": ["animation.player.pray"],
+          "transitions": [
+            { "default": "query.anim_time > 5.1667" }
+          ]
+        }
+      }
+    }
+  }
+}

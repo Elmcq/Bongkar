@@ -1,0 +1,35 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.direction_hud",
+				"texture_width": 192,
+				"texture_height": 14,
+				"visible_bounds_width": 18,
+				"visible_bounds_height": 73,
+				"visible_bounds_offset": [0, 34.5, 0]
+			},
+			"bones": [
+				{
+					"name": "directionhudlol",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-59.7, 0, 0],
+							"size": [119.7, 25, 0],
+							"uv": {
+								"north": {"uv": [54.7, 0], "uv_size": [57.6, 12]},
+								"east": {"uv": [0, 0], "uv_size": [0, 0]},
+								"south": {"uv": [0, 0], "uv_size": [0, 0]},
+								"west": {"uv": [0, 0], "uv_size": [0, 0]},
+								"up": {"uv": [0, 0], "uv_size": [0, 0]},
+								"down": {"uv": [0, 0], "uv_size": [0, 0]}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

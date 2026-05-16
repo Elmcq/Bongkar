@@ -1,0 +1,22 @@
+{
+    "materials": {
+        "version": "1.0.0",
+        "direction_hud:entity_alphablend": {
+            "+defines": [ "USE_UV_ANIM" ],
+            "msaaSupport": "Both",
+            "+samplerStates": [
+                {
+                    "samplerIndex": 0,
+                    "textureWrap": "Repeat",
+                    "textureFilter": "Point"
+                }
+            ]
+        },
+        "stacking_translucency:entity_alphablend": {
+            "+states": [
+                "Blending",
+                "DisableDepthWrite"
+            ]
+        }
+    }
+}
